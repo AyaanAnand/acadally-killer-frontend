@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AcadAlly Killer</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+
+  <div class="app">
+    <header>
+      <div>
+        <h1>AcadAlly Killer</h1>
+        <p>Share → Capture → Solve with AI</p>
+      </div>
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <section class="workspace">
+
+      <!-- LEFT PANEL -->
+      <div class="panel left">
+        <video id="video"></video>
+
+        <div class="buttons">
+          <button id="shareBtn">🖥️ Share Screen</button>
+          <button id="captureBtn">📸 Capture</button>
+          <button id="sendBtn">🚀 Send to AI</button>
+        </div>
+
+        <div id="status" class="status">Waiting for action…</div>
+        <div id="loader" class="loader hidden"></div>
+
+        <!-- ANSWER BOX -->
+        <div id="answerBox" class="answer hidden">
+          <h3>AI Answer</h3>
+          <pre id="answerText"></pre>
+        </div>
+      </div>
+
+      <!-- RIGHT PANEL -->
+      <div class="panel right">
+        <span class="label">Preview</span>
+        <img id="snapshot" />
+      </div>
+
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
